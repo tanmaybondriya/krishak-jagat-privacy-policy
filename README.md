@@ -99,6 +99,7 @@ Crash reports may be retained for up to 180 days for debugging purposes
 8.2 Data Deletion
 Users can clear app data through their device settings
 To request deletion of any information that may have been collected, contact us at info@krishakjagat.org
+
 9. Your Rights and Choices
 You have the right to:
 
@@ -110,6 +111,7 @@ Contact Us: Reach out with any privacy-related questions or concerns
 Device-Level Controls:
 Android: You can limit ad tracking and reset your advertising ID in device settings
 App Permissions: You can manage app permissions through your device settings
+
 10. International Data Transfers
 Our app is primarily designed for users in India. However, some third-party services (like Google Analytics and Firebase) may transfer data internationally. These services comply with applicable data protection laws and provide appropriate safeguards for international transfers.
 
